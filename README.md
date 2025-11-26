@@ -88,11 +88,20 @@ YTTOOL 會：
 使用者無需手動更新！
 
 📁 程式結構（目錄）
+## 📁 程式結構（目錄）
+
+```
 YTTOOL/
- ├── YTTOOL.exe            # 可執行檔（給使用者）
- ├── models/               # Whisper 模型
- ├── VERSION               # 本地版本
- └── ...
+├── YTTOOL.exe                 # 主程式（給使用者）
+├── models/                    # Whisper 模型資料夾
+│   └── whisper-small.bin      # 模型（自動下載）
+├── VERSION                    # 本地版本號
+├── auto_update.py             # 自動更新模組
+├── auto_model_downloader.py   # 模型下載器
+├── main.py                    # 主程式邏輯（EXE 用）
+├── requirements.txt           # 依賴（開發者用）
+└── ...
+```
 
 ✔️ 備註
 
